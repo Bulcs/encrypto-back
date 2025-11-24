@@ -1,0 +1,20 @@
+{
+  "name": "encrypto-back",
+  "version": "1.0.0",
+  "description": "Backend to serve the frontend and provide simple encryption APIs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "NODE_ENV=development node server.js",
+    "vercel-dev": "vercel dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "crypto-js": "^4.2.0"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
